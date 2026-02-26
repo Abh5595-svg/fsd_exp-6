@@ -1,0 +1,165 @@
+.validation-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100vw;
+  background-color: #f0f2f5;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.validation-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 420px;
+}
+
+h2 {
+  text-align: center;
+  color: #1a1a1a;
+  margin-bottom: 25px;
+  font-size: 20px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+  color: #000;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  border-color: #007bff;
+}
+
+.input-error {
+  border-color: #dc3545 !important;
+}
+
+.input-success {
+  border-color: #28a745 !important;
+}
+
+.error-text {
+  color: #dc3545;
+  font-size: 13px;
+  margin-top: 6px;
+  font-weight: bold;
+}
+
+.success-text {
+  color: #28a745;
+  font-size: 13px;
+  margin-top: 6px;
+  font-weight: bold;
+}
+
+/* Password Wrapper */
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-wrapper input {
+  padding-right: 44px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 0;
+  line-height: 1;
+  color: #888;
+}
+
+.toggle-password:hover {
+  color: #333;
+}
+
+/* Strength Bar */
+.strength-bar-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+  height: 6px;
+}
+
+.strength-bar {
+  height: 6px;
+  border-radius: 4px;
+  transition: width 0.4s ease, background-color 0.4s ease;
+}
+
+.strength-label {
+  font-size: 12px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+/* Password Hints */
+.password-hints {
+  margin-top: 10px;
+  background: #f8f9fa;
+  border-radius: 6px;
+  padding: 10px 14px;
+  border: 1px solid #e9ecef;
+}
+
+.password-hints p {
+  font-size: 12px;
+  margin: 3px 0;
+}
+
+.hint-ok {
+  color: #28a745;
+}
+
+.hint-no {
+  color: #aaa;
+}
+
+/* Submit Button */
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 6px;
+}
+
+.submit-btn:hover {
+  background-color: #0056b3;
+}
